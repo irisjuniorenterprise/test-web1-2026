@@ -11,15 +11,18 @@
 <body>
   <header class="site-header">
     <a class="logo" href="index.html">
-      <img src="images/logo-iris.png" alt="Logo IRIS Junior Entreprise" width="60" height="60">
+      <img src="iris-logo.png" alt="Logo IRIS Junior Entreprise" width="60" height="60">
     </a>
     <nav class="site-nav" aria-label="Navigation principale">
       <ul class="nav-links">
-        <!-- TODO T2 : 5 liens <li><a> vers les 5 pages -->
+        <li><a href="index.html" aria-current="page">Accueil</a></li>
+        <li><a href="a-propos.html">À propos</a></li>
+        <li><a href="competences.html">Compétences</a></li>
+        <li><a href="projets.html">Projets</a></li>
+        <li><a href="contact.html">Contact</a></li>
       </ul>
     </nav>
   </header>
-
   <main>
     <section>
       <h1>Bienvenue chez IRIS Junior Entreprise</h1>
@@ -28,10 +31,15 @@
       <p id="message-zone" role="status" aria-live="polite"></p>
     </section>
   </main>
-
   <footer class="site-footer">
     <p>&copy; 2026 IRIS Junior Entreprise — #ToTheNEXTLevel</p>
     <ul class="social-links">
+      <li><a href="mailto:it.irisje@gmail.com" aria-label="Envoyer un email à IRIS Junior Entreprise">Email</a></li>
+      <li><a href="https://github.com/irisjuniorenterprise" target="_blank" rel="noopener noreferrer" aria-label="GitHub IRIS Junior Entreprise">GitHub</a></li>
+      <!-- TODO : remplacer # par l’URL LinkedIn fournie par le facilitateur -->
+      <li><a href="#" aria-label="LinkedIn IRIS Junior Entreprise">LinkedIn</a></li>
+      <!-- TODO : remplacer # par l’URL Instagram fournie par le facilitateur -->
+      <li><a href="#" aria-label="Instagram IRIS Junior Entreprise">Instagram</a></li>
     </ul>
   </footer>
 </body>
