@@ -1,0 +1,110 @@
+/*Annexe comme test de la page */
+/* ===== 1. RESET ===== */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+/* ===== 2. VARIABLES (imposées, noms et valeurs fixes) ===== */
+
+:root {
+  --primary: #1a3969;
+  --on-primary: #ffffff;
+  --secondary: #ff6633;
+  --on-secondary: #ffffff;
+  --accent: #5ab8de;
+  --on-accent: #ffffff;
+}
+
+/* ===== 3. BASE ===== */
+body {
+  font-family: 'Montserrat', Arial, sans-serif;
+  line-height: 1.6;
+  color: #1e293b;
+  background: #f8fafc;
+}
+
+/* ===== 4. HEADER (disposition seulement, couleurs à définir par le consultant) ===== */
+.site-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 20px;
+}
+
+/* ===== 5. NAVIGATION ===== */
+.nav-links {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  list-style: none;
+}
+.nav-links a { text-decoration: none; font-weight: 700; }
+
+/* ===== 6. CONTENU ===== */
+main { max-width: 900px; margin: 0 auto; padding: 20px; }
+section {
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* ===== 7. FOOTER (disposition seulement) ===== */
+.site-footer { padding: 20px; text-align: center; }
+.social-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  list-style: none;
+  margin-top: 12px;
+}
+
+/* ===== 8. ACCESSIBILITÉ ===== */
+:focus-visible { outline: 3px solid var(--secondary); outline-offset: 2px; }
+
+/* ===== 9. DESKTOP (>= 768px) ===== */
+@media (min-width: 768px) {
+  .site-header { flex-direction: row; justify-content: space-between; }
+  .nav-links { flex-direction: row; }
+}
+
+/*============Fin du Test================*/
+
+/* Header */
+.site-header {
+  background: var(--primary);
+  color: var(--on-primary);
+}
+.nav-links a {
+  color: var(--on-primary);
+}
+.nav-links a:hover {
+  color: var(--secondary);
+}
+/* Bouton */
+#btn-action {
+  margin: 12px 0;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  background: var(--accent);
+  color: var(--on-accent);
+}
+#btn-action:hover {
+  background: var(--secondary);
+  color: var(--on-secondary);
+}
+/* Footer */
+.site-footer {
+  background: var(--primary);
+  color: var(--on-primary);
+}
+.social-links a {
+  color: var(--on-primary);
+  text-decoration: none;
+}
