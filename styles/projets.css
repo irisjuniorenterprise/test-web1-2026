@@ -1,0 +1,16 @@
+/* ===== HEADER ===== */
+
+.site-header {
+    background-color: var(--primary);
+    color: var(--on-primary);
+}
+
+/* ===== NAVIGATION ===== */
+
+.nav-links a {
+    color: var(--on-primary);
+}
+
+.nav-links a:hover {
+    color: var(--secondary);
+}
